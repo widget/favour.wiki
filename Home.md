@@ -1,6 +1,7 @@
 Welcome to your wedding favour's manual!
 
 It has two modes:
+
 1. Battery
 2. USB (which is off when not connected)
 
